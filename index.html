@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Urbanist:wght@300;400;600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/default.css">
+    <link rel="stylesheet" href="./css/css.css">
+    <link rel="stylesheet" href="./css/mediaquery.css">
+
+    <style>
+        :root {
+            --beige: #f6efe5;
+            --ivory: #fffaf5;
+            --white: #ffffff;
+            --black: #121212;
+            --brown: #6b4a2e;
+            --deep-brown: #1a120bf1;
+            --wood: #a67a52;
+            --accent: #c79a6b;
+            --accent-light: #ead5bd;
+            --line: rgba(18, 18, 18, 0.12);
+            --shadow: 0 20px 60px rgba(59, 42, 26, 0.18);
+            --radius-lg: 32px;
+            --radius-md: 18px;
+            --radius-sm: 12px;
+            --font-title: "Gowun Batang", serif;
+            --font-body: "Urbanist", "Gowun Batang", serif;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+
+
+            <div class="mobile-menu-top">
+                <p class="mobile-menu-logo lxgw-wenkai-mono-tc-bold">韓貞仙</p>
+                <div class="mobile-menu-icons">
+                    <a href="#"><img src="./images/header_icon_login_01.png" alt="로그인"></a>
+                    <a href="#"><img src="./images/header_icon_shopping_01.png" alt="장바구니"></a>
+                </div>
+
+            </div>
+            <ul class="mobile-nav-list">
+                <li class="mobile-nav-item">
+                    <div class="mobile-nav-title">
+                        브랜드소개
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="mobile-nav-sub">
+                        <ul>
+                            <li><a href="#">매장안내</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="mobile-nav-item">
+                    <div class="mobile-nav-title">
+                        구매하기
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="mobile-nav-sub">
+                        <ul>
+                            <li><a href="#">전체상품</a></li>
+                            <li><a href="#">선물세트</a></li>
+                            <li><a href="#">대량주문</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="mobile-nav-item">
+                    <div class="mobile-nav-title">
+                        공지사항
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="mobile-nav-sub">
+                        <ul>
+                            <li><a href="#">이벤트</a></li>
+                            <li><a href="#">공지사항</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="mobile-nav-item">
+                    <div class="mobile-nav-title">
+                        고객문의
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="mobile-nav-sub">
+                        <ul>
+                            <li><a href="#">1:1문의</a></li>
+                            <li><a href="#">배송문의</a></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+
+
+        </div>
+    </div>
+
+    <!-- ✅ header: 햄버거  -->
+    <header id="header-wrap">
+        <h1 class="logo lxgw-wenkai-mono-tc-bold">韓貞仙</h1>
+
+        <nav class="gnb">
+            <ul>
+                <li>
+                    <a href="#">브랜드소개</a>
+                    <div class="gnb-sub">
+                        <ul>
+                            <li><a href="#">매장안내</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <a href="#">구매하기</a>
+                    <div class="gnb-sub">
+                        <ul>
+                            <li><a href="#">전체상품</a></li>
+                            <li><a href="#">선물세트</a></li>
+                            <li><a href="#">대량주문</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <a href="#">공지사항</a>
+                    <div class="gnb-sub">
+                        <ul>
+                            <li><a href="#">이벤트</a></li>
+                            <li><a href="#">공지사항</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <a href="#">고객문의</a>
+                    <div class="gnb-sub">
+                        <ul>
+                            <li><a href="#">1:1문의</a></li>
+                            <li><a href="#">배송문의</a></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="gnb-right">
+            <ul>
+                <li><a href="#"><img src="./images/header_icon_login_01.png" alt="#"></a></li>
+                <li><a href="#"><img src="./images/header_icon_shopping_01.png" alt=""></a></li>
+            </ul>
+        </div>
+
+        <!-- ✅ 햄버거 버튼 -->
+        <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+        <div class="visual-frame">
+            <div class="visual-title">
+                <h2 class="lxgw-wenkai-mono-tc-bold" style="font-size: 90px">韓貞仙</h2>
+                <p class="visual-sub-title">HANJUNGSUN</p>
+                <p class="visual-text">
+                    신선한 과일에 전통을 더하다<br>
+                    최상급 재료로 빚어낸 다채로운 찹쌀떡을 만나보세요.
+                </p>
+            </div>
+        </div>
+    </main>
+
+
+    <section id="menu_wrap">
+        <h2><span class="headline-bold">신선한 생과일</span>과 <br>
+            <span class="headline-bold">전통적인 방식</span>으로 빚은 찹쌀떡의 조화를 경험해보세요.
+        </h2>
+
+        <div class="menu-tabs">
+            <button class="tab-btn active" data-tab="rice-cake">찹쌀떡</button>
+            <button class="tab-btn" data-tab="gift-set">선물세트</button>
+        </div>
+
+        <div class="menu_swiper">
+            <div class="swiper mySwiper swiper-rice-cake active">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <article class="menu-product-card">
+                            <span class="menu-badge">Best</span>
+                            <div class="menu-product-image">
+                                <img src="./images/product_img_01.png" alt="초코딸기 찹쌀떡">
+                            </div>
+                            <p class="menu-product-name-ko">초코딸기 찹쌀떡</p>
+                            <p class="menu-product-name-en">CHOCOLATE STRAWBERRY</p>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="menu-product-card">
+                            <span class="menu-badge menu-badge-new">New</span>
+                            <div class="menu-product-image">
+                                <img src="./images/product_img_02.png" alt="두바이 찹쌀떡">
+                            </div>
+                            <p class="menu-product-name-ko">두바이 찹쌀떡</p>
+                            <p class="menu-product-name-en">DUBAI CHOCOLATE</p>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="menu-product-card">
+                            <span class="menu-badge menu-badge-limited">한정수량</span>
+                            <div class="menu-product-image">
+                                <img src="./images/product_img_03.png" alt="골드키위 찹쌀떡">
+                            </div>
+                            <p class="menu-product-name-ko">골드키위 찹쌀떡</p>
+                            <p class="menu-product-name-en">GOLD KIWI</p>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="menu-product-card">
+                            <div class="menu-product-image">
+                                <img src="./images/product_img_04.png" alt="홍시 찹쌀떡">
+                            </div>
+                            <p class="menu-product-name-ko">홍시 찹쌀떡</p>
+                            <p class="menu-product-name-en">RIPE PERSIMMON</p>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="menu-product-card">
+                            <div class="menu-product-image">
+                                <img src="./images/product_img_05.png" alt="앙버터 찹쌀떡">
+                            </div>
+                            <p class="menu-product-name-ko">앙버터 찹쌀떡</p>
+                            <p class="menu-product-name-en">SWEET REDENAN & BUTTER</p>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="menu-product-card">
+                            <div class="menu-product-image">
+                                <img src="./images/product_img_06.png" alt="샤인머스캣 찹쌀떡">
+                            </div>
+                            <p class="menu-product-name-ko">샤인머스캣 찹쌀떡</p>
+                            <p class="menu-product-name-en">SHINE MUSCAT</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+            <div class="swiper mySwiper swiper-gift-set">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <article class="menu-product-card">
+                            <div class="menu-product-image">
+                                <img src="./images/set_img_05.png" alt="6구 선물세트">
+                            </div>
+                            <p class="menu-product-name-ko">한정선 6구 선물세트</p>
+                            <p class="menu-product-name-en">6ea gift set</p>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="menu-product-card">
+                            <div class="menu-product-image">
+                                <img src="./images/set_img_06.png" alt="9구 선물세트">
+                            </div>
+                            <p class="menu-product-name-ko">한정선 9구 선물세트</p>
+                            <p class="menu-product-name-en">9ea gift set</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="inner-wrap">
+        <div class="inner-pin">
+
+            <div class="inner-headline">
+                <p>'한정선(韓精選)'은 <span class="headline-bold">'한국의 엄선된 재료'라는 의미</span>처럼,<br>
+                    최상급 재료를 엄선하고 <span class="headline-bold">보이지 않는 과정까지</span> 정성을 담습니다.</p>
+            </div>
+
+            <div class="inner-grid">
+                <div class="inner-text">
+                    <div class="inner-text-item active" data-group="0">
+                        <h2>엄선된 국산 100% 재료 사용</h2>
+                        <p>강화도의 고품질 찹쌀을 곱게 갈아 전통적인 방식으로 치대어<br>
+                            시간이 지나도 쉽게 굳지 않고 극강의 쫄깃함을 선사합니다.</p>
+                    </div>
+                    <div class="inner-text-item" data-group="1">
+                        <h2>섬세하고 정성스런 수제공정</h2>
+                        <p>매일 아침 손으로 빚은 얇은 떡피,<br>
+                            보이지 않는 과정까지 정성을 더해 완성합니다.</p>
+                    </div>
+                    <div class="inner-text-item" data-group="2">
+                        <h2>제철 과일의 신선함</h2>
+                        <p>매일 아침 공급받는 신선한 생과일, 과일 본연의 맛을<br>
+                            살리기 위해 크기에 맞춰 팥소의 양을 섬세하게 조절합니다.</p>
+                    </div>
+                </div>
+
+                <div class="inner-cards">
+                    <!-- 그룹 0 -->
+                    <div class="inner-mobile-group">
+                        <div class="card-group" id="card-group-0">
+                            <div class="card"><img src="./images/rice01.jpg" alt=""></div>
+                            <div class="card"><img src="./images/rice02.jpg" alt=""></div>
+                            <div class="card"><img src="./images/rice03.jpg" alt=""></div>
+                        </div>
+                        <div class="mobile-text-block" data-group="0">
+                            <h2>엄선된 국산 100% 재료 사용</h2>
+                            <p>강화도의 고품질 찹쌀을 곱게 갈아 전통적인 방식으로 치대어
+                                시간이 지나도 쉽게 굳지 않고 극강의 쫄깃함을 선사합니다.</p>
+                        </div>
+                    </div>
+
+                    <!-- 그룹 1 -->
+                    <div class="inner-mobile-group">
+                        <div class="card-group" id="card-group-1">
+                            <div class="card card-reveal"><img src="./images/handmade01.jpg" alt=""></div>
+                            <div class="card card-reveal"><img src="./images/handmade02.jpg" alt=""></div>
+                            <div class="card card-reveal"><img src="./images/handmade03.jpg" alt=""></div>
+                        </div>
+                        <div class="mobile-text-block" data-group="1">
+                            <h2>섬세하고 정성스런 수제공정</h2>
+                            <p>매일 아침 손으로 빚은 얇은 떡피,
+                                보이지 않는 과정까지 정성을 더해 완성합니다.</p>
+                        </div>
+                    </div>
+
+                    <!-- 그룹 2 -->
+                    <div class="inner-mobile-group">
+                        <div class="card-group" id="card-group-2">
+                            <div class="card card-reveal"><img src="./images/fresh01.jpg" alt=""></div>
+                            <div class="card card-reveal"><img src="./images/fresh02.jpg" alt=""></div>
+                            <div class="card card-reveal"><img src="./images/fresh03.jpg" alt=""></div>
+                        </div>
+                        <div class="mobile-text-block" data-group="2">
+                            <h2>제철 과일의 신선함</h2>
+                            <p>매일 아침 공급받는 신선한 생과일, 과일 본연의 맛을
+                                살리기 위해 크기에 맞춰 팥소의 양을 섬세하게 조절합니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="event-wrap">
+        <div class="event-header">
+            <h2 class="event-title">마음을 전하는 선물</h2>
+            <div class="event-sub-row">
+                <p class="event-subtitle">한정선에서 진행중인 다양한 선물 구성들을 만나보세요.</p>
+                <a href="#" class="event-more-btn">MORE <span>→</span></a>
+            </div>
+        </div>
+        <div class="event-cards">
+            <div class="event-card">
+                <div class="event-card-img">
+                    <img src="./images/event01.jpg" alt="이벤트 1">
+                    <div class="event-card-overlay"><span>VIEW</span></div>
+                </div>
+            </div>
+            <div class="event-card">
+                <div class="event-card-img">
+                    <img src="./images/event02.jpg" alt="이벤트 2">
+                    <div class="event-card-overlay"><span>VIEW</span></div>
+                </div>
+            </div>
+            <div class="event-card">
+                <div class="event-card-img">
+                    <img src="./images/event03.jpg" alt="이벤트 3">
+                    <div class="event-card-overlay"><span>VIEW</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="space-wrap">
+        <div class="space-sticky">
+            <div class="space-img-wrap">
+                <img src="./images/hangari_bg.jpg" alt="한정선 공간">
+            </div>
+            <div class="space-content">
+                <div class="space-tag">韓貞仙 SPACE</div>
+                <h2 class="space-main-txt">
+                    한정선 : 韓貞仙<br>
+                    한국의 정서를 느낄 수 있는 공간
+                </h2>
+                <p class="space-sub-txt">
+                    온화한 백색의 꾸밈없는 형태의 백자 항아리는<br>
+                    '복(福)'을 담는 의미로 한정선에 방문하시는 분들께 <br>
+                    '복(福)'을 전달하고자 벽장 가득 진열되어 있습니다.<br><br>
+                    한정선과 함께 한국의 정서가 담긴 따뜻한 디저트를 즐기며,<br>
+                    복이 가득한 하루를 맞이하시길 바랍니다.
+                </p>
+                <a href="#" class="space-btn">매장 방문하기 →</a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!--======== 가까운 매장 찾기 섹션 =======-->
+    <section id="store-find-wrap">
+        <div class="store-find-panel">
+            <div class="store-find-visual">
+                <div class="store-main-circle">
+                    <img src="./images/search_img_서울역점.jpg" alt="서울역점 매장">
+                </div>
+                <div class="store-logo-circle">
+                    <span class="store-logo-kr">韓貞仙</span>
+                    <span class="store-logo-en">HANJUNGSUN</span>
+                </div>
+            </div>
+
+            <div class="store-find-content">
+                <h2 class="store-find-title">가까운 매장 찾기</h2>
+
+                <div class="store-chip-row">
+                    <button type="button" data-store="seongsu" data-image="./images/search_img_seongsu.jpg"
+                        data-alt="성수본점 매장" data-address="서울특별시 성동구 연무장길 43-1, 1층">성수본점</button>
+                    <button type="button" class="is-active" data-store="seoul-station"
+                        data-image="./images/search_img_seoul-station.jpg" data-alt="서울역점 매장"
+                        data-address="서울특별시 용산구 한강대로 405 서울역 2층">서울역점</button>
+                    <button type="button" data-store="the-hyundai-seoul" data-image="./images/search_img_thehyundai.jpg"
+                        data-alt="더현대서울점 매장" data-address="서울특별시 영등포구 여의대로 108, B1층">더현대서울점</button>
+                    <button type="button" data-store="hyundai-trade-center"
+                        data-image="./images/search_img_tradecenter.jpg" data-alt="현대백화점 무역센터점 매장"
+                        data-address="서울특별시 강남구 테헤란로 517, B1층 (H키친 맞은편)">현대백화점 무역센터점</button>
+                    <button type="button" data-store="shinsegae-gangnam" data-image="./images/search_img_gangnam.jpg"
+                        data-alt="신세계 강남점 매장" data-address="서울특별시 서초구 신반포로 176, 센트럴시티 B1층 스위트파크 내">신세계 강남점</button>
+                </div>
+
+                <div class="store-info-card">
+                    <p><img src="./images/search_icon_01.png" alt="주소"><span class="store-address-text">서울특별시 용산구 한강대로
+                            405 서울역 2층</span></p>
+                    <p><img src="./images/search_icon_02.png" alt="영업시간">매일 10:30 - 22:00 연중무휴</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer id="footer-wrap">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <h2 class="lxgw-wenkai-mono-tc-bold">韓貞仙</h2>
+                    <p>hanjungsun</p>
+                </div>
+                <nav class="footer-nav">
+                    <div class="footer-nav-col">
+                        <h4>브랜드소개</h4>
+                    </div>
+                    <div class="footer-nav-col">
+                        <h4>구매하기</h4>
+                        <ul>
+                            <li><a href="#">전체상품</a></li>
+                            <li><a href="#">대량구매</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-col">
+                        <h4>공지사항</h4>
+                        <ul>
+                            <li><a href="#">이벤트</a></li>
+                            <li><a href="#">리뷰</a></li>
+                            <li><a href="#">공지사항</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-col">
+                        <h4>고객센터</h4>
+                        <ul>
+                            <li><a href="#">1:1문의</a></li>
+                            <li><a href="#">지점안내</a></li>
+                            <li><a href="#">배송안내</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>대표: 김규태</p>
+                <p>상호명: (주)한정선</p>
+                <p>주소 : 서울 성동구 연무장17길 14, 1층 102호, 103호</p>
+                <p>사업자등록번호 : 209-45-06542</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 플로팅 메뉴 -->
+    <div class="floating-menu">
+        <div class="floating-item floating-kakao">
+            <div class="floating-qr-popup">
+                <img src="./images/QRcode.png" alt="카카오톡 QR">
+                <p>카카오톡 채널</p>
+            </div>
+            <button class="floating-btn">
+                <img src="./images/QRcode.png" alt="카카오톡">
+            </button>
+        </div>
+        <div class="floating-item">
+            <a href="https://instagram.com/" target="_blank" class="floating-btn floating-insta">
+                <img src="./images/insta_icon.png" alt="인스타그램">
+            </a>
+        </div>
+        <div class="floating-item">
+            <button class="floating-btn floating-top" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+                <p>Top</p>
+            </button>
+        </div>
+    </div>
+    <!-- ----------------------------------- Smooth scroll ----------------------------------- -->
+    <script src="https://unpkg.com/lenis@1.2.3/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/ScrollToPlugin.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="js/smooth_scroll.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <div class="cursor-img"></div>
+
+    <script src="./js/js.js"></script>
+
+    <script>
+        // ===== 헤더 스크롤 블러 =====
+        window.addEventListener("scroll", function () {
+            const header = document.getElementById("header-wrap");
+            if (window.scrollY > 50) {
+                header.classList.add("scrolled");
+            } else {
+                header.classList.remove("scrolled");
+            }
+        });
+
+        // ===== 커서 =====
+        const cursor = document.querySelector(".cursor-img");
+        const mainSection = document.querySelector("main");
+
+        document.addEventListener("mousemove", (e) => {
+            cursor.style.left = e.clientX + "px";
+            cursor.style.top = e.clientY + "px";
+        });
+
+        mainSection.addEventListener("mouseenter", () => {
+            cursor.style.opacity = "1";
+        });
+
+        mainSection.addEventListener("mouseleave", () => {
+            cursor.style.opacity = "0";
+        });
+
+        // ===== 공간 섹션 스크롤 애니메이션 (데스크탑만) =====
+        if (window.innerWidth > 768) {
+            const spaceImgWrap = document.querySelector('.space-img-wrap');
+            const spaceContent = document.querySelector('.space-content');
+
+            if (spaceImgWrap) {
+                ScrollTrigger.create({
+                    trigger: '#space-wrap',
+                    start: 'top top',
+                    end: 'bottom bottom',
+                    onUpdate: (self) => {
+                        const p = self.progress;
+                        gsap.set(spaceImgWrap, {
+                            width: gsap.utils.interpolate(100, 37, p) + '%',
+                            borderRadius: gsap.utils.interpolate(0, 24, p) + 'px',
+                        });
+                        const cp = Math.max(0, (p - 0.4) / 0.6);
+                        gsap.set(spaceContent, {
+                            opacity: cp,
+                            x: gsap.utils.interpolate(60, 0, cp)
+                        });
+                    }
+                });
+            }
+        }
+
+        // ===== Swiper =====
+        var swiperRiceCake = new Swiper(".swiper-rice-cake", {
+            freeMode: true,
+            navigation: {
+                nextEl: ".swiper-rice-cake .swiper-button-next",
+                prevEl: ".swiper-rice-cake .swiper-button-prev",
+            },
+            breakpoints: {
+                0: { slidesPerView: 1.3, spaceBetween: 16 },
+                480: { slidesPerView: 2, spaceBetween: 20 },
+                769: { slidesPerView: 3, spaceBetween: 24 },
+                1200: { slidesPerView: 4, spaceBetween: 30 },
+            }
+        });
+
+        var swiperGiftSet = new Swiper(".swiper-gift-set", {
+            freeMode: true,
+            navigation: {
+                nextEl: ".swiper-gift-set .swiper-button-next",
+                prevEl: ".swiper-gift-set .swiper-button-prev",
+            },
+            loop: false,
+            breakpoints: {
+                0: { slidesPerView: 1.3, spaceBetween: 16 },
+                480: { slidesPerView: 2, spaceBetween: 20 },
+                769: { slidesPerView: 3, spaceBetween: 24 },
+                1200: { slidesPerView: 4, spaceBetween: 30 },
+            }
+        });
+
+        // ===== 탭 전환 =====
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const allSwipers = document.querySelectorAll('.menu_swiper .swiper');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', function () {
+                tabBtns.forEach(b => b.classList.remove('active'));
+                allSwipers.forEach(s => s.classList.remove('active'));
+                this.classList.add('active');
+                const tabType = this.getAttribute('data-tab');
+                if (tabType === 'rice-cake') {
+                    document.querySelector('.swiper-rice-cake').classList.add('active');
+                } else if (tabType === 'gift-set') {
+                    document.querySelector('.swiper-gift-set').classList.add('active');
+                }
+            });
+        });
+
+        // =====  햄버거 메뉴 =====
+        (function () {
+            const hamburger = document.getElementById('hamburger');
+            const mobileMenu = document.getElementById('mobileMenu');
+
+            if (!hamburger || !mobileMenu) return;
+
+            hamburger.addEventListener('click', function () {
+                const isOpen = mobileMenu.classList.contains('open');
+                if (isOpen) {
+                    hamburger.classList.remove('open');
+                    mobileMenu.classList.remove('open');
+                    document.body.style.overflow = '';
+                } else {
+                    hamburger.classList.add('open');
+                    mobileMenu.classList.add('open');
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+
+            // 서브메뉴 아코디언
+            document.querySelectorAll('.mobile-nav-title').forEach(function (title) {
+                title.addEventListener('click', function () {
+                    const item = this.closest('.mobile-nav-item');
+                    const isOpen = item.classList.contains('open');
+                    document.querySelectorAll('.mobile-nav-item.open').forEach(el => el.classList.remove('open'));
+                    if (!isOpen) item.classList.add('open');
+                });
+            });
+
+            // 링크 클릭 시 메뉴 닫기
+            mobileMenu.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    hamburger.classList.remove('open');
+                    mobileMenu.classList.remove('open');
+                    document.body.style.overflow = '';
+                });
+            });
+        })();
+
+    </script>
+
+</body>
+
+</html>
